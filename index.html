@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Receta</title>
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+  <body>
+    <main id="tarjeta">
+      <div class="receta-item">
+        <img src="langosta.jpeg" alt="pastel" id="img-pastel" onclick="mostrarReceta('info-pastel')">
+      </div>
+
+      <div id="info-pastel" class="info-receta">
+        <div class="receta-contenido">
+          <div class="contenido-dividido">
+            <div class="receta-texto">
+              <h1>LANGOSTA AL VAPOR CON MANTEQUILLA</h1>
+              <h3>INGREDIENTES</h3>
+              <ul>
+              <li>800 g de langosta</li>
+              <li>½ taza de vinagre blanco</li>
+              <li>1 barra de mantequilla</li> 
+              <li>1 cucharada de cebollín picado</li>
+              </ul>
+              </h3>
+              <h3>PROCEDIMIENTO</h3>
+              <p>Para preparar la langosta al vapor con mantequilla, comienza hirviendo aproximadamente 15 tazas de agua junto con media taza de vinagre blanco en una olla grande. Cuando el agua esté en ebullición, introduce las langostas y cocínalas durante tres minutos. Luego, retíralas del agua y separa las colas y las manos del cuerpo. Regresa estas partes al agua hirviendo y continúa la cocción por cinco minutos más para asegurarte de que estén bien cocidas. Mientras tanto, derrite una barra de mantequilla en un recipiente pequeño, añadiendo un poco del agua caliente de la cocción para suavizarla, y mezcla con cebollín picado para darle un toque fresco. Finalmente, sirve las piezas de langosta acompañadas de la mantequilla derretida con cebollín como salsa para sumergir. Esta preparación resalta el sabor natural de la langosta con un toque aromático y delicado.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="receta-imagen">
+          <img src="langosta.jpeg">
+        </div>
+
+        <button class="boton-cerrar" onclick="cerrarReceta('info-pastel')">Cerrar Receta</button>
+</div>
+    </main>
+
+    <script src="java.js"></script>
+  </body>
+</html>

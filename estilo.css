@@ -1,0 +1,108 @@
+.receta-item img{
+    cursor: pointer;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    transition: transform 0.3s;
+  }
+  
+  .receta-item img:hover{
+    transform: scale(1.03);
+  }
+  
+  .receta-texto{
+    flex-basis: 60%;
+  }
+  
+  .info-receta{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 230, 193, 0.9);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .receta-contenido{
+    background-color: rgb(253, 197, 123);
+    color: #131212;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 90%;
+    width: 90%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* este punto me sirve para dividir la presentación, un lado estará la receta y del otro lado la imagen */
+  .contenido-dividido{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-bottom: 25px;
+  }
+
+  .receta-imagen {
+    flex-basis: 40%;
+    text-align: center;
+  }
+  
+  .receta-imagen img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+  }
+  
+  .receta-contenido h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .receta-contenido p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  
+  .receta-contenido button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #e74c3c;
+    color: rgb(247, 154, 118);
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .receta-contenido button:hover {
+    background-color: #fdcf78;
+  }
+  
+  #tarjeta {
+    display: grid; /*esta propiedad permite trabajar con un contenedor en cuadricula */
+    grid-template-columns: repeat(auto-fit, minmax(25px, 1fr));
+    /*Significa que quieres que el contenedor de la cuadrícula tenga tantas columnas como sea posible, donde cada
+    columna debe tener un ancho mínimo de 250 pixeles y un ancho máximo de 1 parte fraccionaria (1fr).*/
+    gap: 20px; /* se usa para dar espacio entre las columnas*/
+    padding: 20px; /* crea espacio entre el contenido y los bordes */
+  }
+  
+  .producto-card {
+    background-color: rgb(255, 169, 111);
+    border: 1px solid #fcc586;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 20px 8px rgba(231, 226, 226, 0.1); /*sombra*/
+  }
+  .receta-contenido button {
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
+  }
+  
